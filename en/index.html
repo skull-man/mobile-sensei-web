@@ -5,138 +5,265 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Mobile Sensei — Japanese trainer and quick reference</title>
   <meta name="description" content="Mobile Sensei is a pocket trainer and quick reference for Japanese: 231 grammar points, kana, kanji, dictionary and practice. Offline, no ads or subscriptions." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="canonical" href="https://mobilesensei.ru/en/" />
+  <link rel="alternate" hreflang="ru" href="https://mobilesensei.ru/" />
+  <link rel="alternate" hreflang="en" href="https://mobilesensei.ru/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://mobilesensei.ru/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mobile Sensei" />
+  <meta property="og:title" content="Mobile Sensei — Japanese trainer and quick reference" />
+  <meta property="og:description" content="Mobile Sensei is a pocket trainer and quick reference for Japanese: 231 grammar points, kana, kanji, dictionary and practice. Offline, no ads or subscriptions." />
+  <meta property="og:url" content="https://mobilesensei.ru/en/" />
+  <meta property="og:image" content="https://mobilesensei.ru/images/og-en.png" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mobile Sensei — Japanese trainer and quick reference" />
+  <meta name="twitter:description" content="Mobile Sensei is a pocket trainer and quick reference for Japanese: 231 grammar points, kana, kanji, dictionary and practice. Offline, no ads or subscriptions." />
+  <meta name="twitter:image" content="https://mobilesensei.ru/images/og-en.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.png" />
+  <link rel="icon" href="../images/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="../images/apple-touch-icon.png" />
+  <link rel="manifest" href="../site.webmanifest" />
+  <meta name="theme-color" content="#f0e6da" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)" />
+  <!-- Аналитика выключена по умолчанию. Для включения GoatCounter добавьте:
+       <meta name="ms-analytics" content="https://YOURCODE.goatcounter.com/count" /> -->
+  <script>(function(){try{var c=localStorage.getItem("ms-theme")||"system";var d=c==="dark"||(c==="system"&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.dataset.theme=d?"dark":"light";}catch(e){}})();</script>
   <link rel="stylesheet" href="../styles.css" />
+  <script defer src="../assets/site.js"></script>
+  <script defer src="../assets/analytics.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Mobile Sensei","operatingSystem":"Android","applicationCategory":"EducationalApplication","applicationSubCategory":"Japanese language learning","softwareVersion":"3.0.0","datePublished":"2026-12-14","inLanguage":["ru","en"],"description":"A pocket trainer and quick reference for Japanese: 231 grammar points, kana, kanji, dictionary and practice. Offline, with no ads or subscriptions.","offers":{"@type":"Offer","price":"0","priceCurrency":"RUB"},"downloadUrl":"https://play.google.com/store/apps/details?id=com.skull.nihongosensei&utm_source=mobilesensei.ru&utm_medium=website&utm_campaign=schema","installUrl":["https://play.google.com/store/apps/details?id=com.skull.nihongosensei&utm_source=mobilesensei.ru&utm_medium=website&utm_campaign=schema","https://www.rustore.ru/catalog/app/com.skull.nihongosensei?utm_source=mobilesensei.ru&utm_medium=website&utm_campaign=schema"],"image":"https://mobilesensei.ru/images/icon-512.png","screenshot":["https://mobilesensei.ru/images/Screen-1.jpg","https://mobilesensei.ru/images/Screen-2.jpg","https://mobilesensei.ru/images/Screen-3.jpg","https://mobilesensei.ru/images/Screen-4.jpg","https://mobilesensei.ru/images/Screen-5.jpg","https://mobilesensei.ru/images/Screen-6.jpg","https://mobilesensei.ru/images/Screen-7.jpg","https://mobilesensei.ru/images/Screen-8.jpg"],"author":{"@type":"Person","name":"Skull"},"publisher":{"@type":"Organization","name":"Mobile Sensei"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the app free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Mobile Sensei is free to download on Google Play and RuStore. There are no ads, subscriptions or in-app purchases."}},{"@type":"Question","name":"Does it need the internet?","acceptedAnswer":{"@type":"Answer","text":"No. Grammar, kana, kanji, the dictionary and trainers work offline. The internet may only be needed by the app store for installation and updates."}},{"@type":"Question","name":"Where is my progress stored?","acceptedAnswer":{"@type":"Answer","text":"Only on your device, in a local database and Android settings. No account is required, and data is not sent to the developer."}},{"@type":"Question","name":"Can I move my data to another phone?","acceptedAnswer":{"@type":"Answer","text":"Yes. Settings include a file backup with progress, grammar, dictionaries, personal words and kanji. You can save the file and restore it on another device."}},{"@type":"Question","name":"Is Japanese audio available?","acceptedAnswer":{"@type":"Answer","text":"Yes, it uses Android’s system text-to-speech engine (TTS). If a Japanese voice is not installed, you can add one in system settings."}},{"@type":"Question","name":"Is it suitable for beginners?","acceptedAnswer":{"@type":"Answer","text":"Yes. Start with the first grammar topics, kana charts and short sessions. The material covers N5 and N4, but regularity matters most."}},{"@type":"Question","name":"Can I study words from my own list?","acceptedAnswer":{"@type":"Answer","text":"Yes. The dictionary has a personal list, groups, tags and import from JSON, XLSX and CSV. Your words take part in practice alongside the general list."}}]}</script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <div class="wrap">
     <header class="site-header">
       <a class="brand" href="index.html">
         <img src="../images/logo.webp" alt="" width="40" height="40" />
         Mobile Sensei
       </a>
-      <nav class="nav">
+      <nav class="nav" aria-label="Main navigation">
         <a href="#features">Features</a>
         <a href="#screens">Screenshots</a>
+        <a href="guides.html">Guides</a>
+        <a href="press.html">Press kit</a>
         <a href="privacy.html">Privacy</a>
-        <span class="lang">
-          <a href="../index.html">Русский</a>
-          <a href="index.html" aria-current="page">English</a>
+        <span class="lang" aria-label="Language">
+          <a href="../index.html">RU</a>
+          <a href="#" aria-current="page">EN</a>
         </span>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme" title="Toggle theme"></button>
       </nav>
     </header>
-
-    <section class="hero">
-      <h1>Mobile Sensei</h1>
-      <p class="lead">
-        A pocket trainer and quick reference for Japanese.
-        231 grammar points, kana, kanji, dictionary and practice —
-        offline, with no ads or subscriptions.
-      </p>
-      <div class="cta-row">
-        <a class="btn btn-primary"
-           href="https://play.google.com/store/apps/details?id=com.skull.nihongosensei">
-          Google Play
-        </a>
-        <a class="btn btn-primary"
-           href="https://www.rustore.ru/catalog/app/com.skull.nihongosensei">
-          RuStore
-        </a>
-        <a class="btn btn-ghost" href="privacy.html">Privacy Policy</a>
+    <main id="main">
+<section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Japanese every day</p>
+        <h1>Mobile Sensei</h1>
+        <p class="lead">A pocket trainer and quick reference for Japanese. 231 grammar points, kana, kanji, dictionary and practice — offline, with no ads or subscriptions.</p>
+        <ul class="trust-row">
+          <li>Offline</li>
+          <li>No ads</li>
+          <li>No subscriptions</li>
+          <li>Data on your device</li>
+        </ul>
+        <div class="store-ctas">
+          <div class="store-cta">
+            <img class="store-qr" src="../images/qr-google-play.png" alt="Google Play QR code" width="96" height="96" />
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.skull.nihongosensei&utm_source=mobilesensei.ru&utm_medium=website&utm_campaign=home_hero_en" data-track="google_play_hero">Google Play</a>
+          </div>
+          <div class="store-cta">
+            <img class="store-qr" src="../images/qr-rustore.png" alt="RuStore QR code" width="96" height="96" />
+            <a class="btn btn-primary" href="https://www.rustore.ru/catalog/app/com.skull.nihongosensei?utm_source=mobilesensei.ru&utm_medium=website&utm_campaign=home_hero_en" data-track="rustore_hero">RuStore</a>
+          </div>
+          <a class="btn btn-ghost store-privacy" href="privacy.html">Privacy Policy</a>
+        </div>
       </div>
-      <p class="note">
-        Android · version 3.0 · works offline · data stays on your device
-      </p>
+      <div class="hero-visual">
+        <figure class="phone">
+          <img class="hero-shot hero-shot-light" src="../images/Screen-1.jpg" alt="Mobile Sensei home screen" width="720" height="1616" fetchpriority="high" />
+          <img class="hero-shot hero-shot-dark" src="../images/dark/Screen-dark-1.jpg" alt="Mobile Sensei home screen in dark theme" width="720" height="1616" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <h2>How it works</h2>
+      <p class="section-lead">No complicated setup: open the app, see your next step, practise.</p>
+      <ol class="steps">
+        <li><span class="step-num">1</span><strong>See what to do today</strong><span>Your daily goal, review queue and next step are on the home screen.</span></li>
+        <li><span class="step-num">2</span><strong>Do a short session</strong><span>5–10 minutes of words, grammar, kana or a quiz — on a commute or a break.</span></li>
+        <li><span class="step-num">3</span><strong>Review and come back tomorrow</strong><span>Spaced repetition brings words and kanji back at the right time; progress is saved.</span></li>
+      </ol>
     </section>
 
     <section class="section" id="features">
       <h2>What’s inside</h2>
       <ul class="features">
-        <li>
-          <strong>Grammar N5 &amp; N4</strong>
-          <span>50 lesson-topics and 231 grammar points: formulas, explanations, examples and typical mistakes. Examples use kana only.</span>
-        </li>
-        <li>
-          <strong>Kana &amp; kanji</strong>
-          <span>Hiragana and katakana charts, readings, meanings, stroke order, practice and spaced repetition.</span>
-        </li>
-        <li>
-          <strong>Dictionary</strong>
-          <span>A general dictionary and a personal list: groups, tags, word forms, import from JSON, XLSX and CSV.</span>
-        </li>
-        <li>
-          <strong>Practice</strong>
-          <span>Smart quiz, translation input, listening, dictation, fill in the blanks, pairs, word order, flashcards and SRS.</span>
-        </li>
-        <li>
-          <strong>Notes &amp; plans</strong>
-          <span>Personal notes, study plans, reminders and a daily goal.</span>
-        </li>
-        <li>
-          <strong>Statistics</strong>
-          <span>Day streak, XP, level, weekly activity, achievements and kanji progress.</span>
-        </li>
-        <li>
-          <strong>Data</strong>
-          <span>Backups of progress, grammar, dictionaries and kanji. Import words and kanji, export the dictionary to Anki.</span>
-        </li>
-        <li>
-          <strong>Comfort</strong>
-          <span>Light and dark theme, Russian and English interface. No ads, subscriptions or account.</span>
-        </li>
-      </ul>
-    </section>
-
-    <section class="section" id="new">
-      <h2>New in 3.0</h2>
-      <ul class="features">
-        <li>
-          <strong>New grammar</strong>
-          <span>50 lesson-topics and 231 points based on Minna no Nihongo and Genki. Examples use kana only, without kanji.</span>
-        </li>
-        <li>
-          <strong>Dark theme</strong>
-          <span>Light, dark or system theme. The accent color stays fixed to the brand.</span>
-        </li>
-        <li>
-          <strong>Personal dictionary</strong>
-          <span>Your own words, groups and tags, word forms, JSON/XLSX/CSV import and Anki export.</span>
-        </li>
-        <li>
-          <strong>Kanji and backups</strong>
-          <span>Kanji progress, writing practice and backups that include dictionaries and kanji.</span>
-        </li>
+        <li><strong>Grammar N5 & N4</strong><span>50 lesson-topics and 231 grammar points: formulas, explanations, examples and typical mistakes. Examples use kana only.</span></li>
+        <li><strong>Kana & kanji</strong><span>Hiragana and katakana charts, readings, meanings, stroke order, practice and spaced repetition.</span></li>
+        <li><strong>Dictionary</strong><span>A general dictionary and a personal list: groups, tags, word forms, import from JSON, XLSX and CSV.</span></li>
+        <li><strong>Practice</strong><span>Smart quiz, translation input, listening, dictation, fill in the blanks, pairs, word order, flashcards and SRS.</span></li>
+        <li><strong>Notes & plans</strong><span>Personal notes, study plans, reminders and a daily goal.</span></li>
+        <li><strong>Statistics</strong><span>Day streak, XP, level, weekly activity, achievements and kanji progress.</span></li>
+        <li><strong>Data</strong><span>Backups of progress, grammar, dictionaries and kanji. Import words and kanji, export the dictionary to Anki.</span></li>
+        <li><strong>Comfort</strong><span>Light and dark theme, Russian and English interface. No ads, subscriptions or account.</span></li>
       </ul>
     </section>
 
     <section class="section screens" id="screens">
       <h2>Screenshots</h2>
-      <div class="screen-row">
-        <img src="../images/Screen-1.jpg" alt="Home: daily goal and quick access" loading="lazy" />
-        <img src="../images/Screen-2.jpg" alt="Grammar: 231 topics by lesson" loading="lazy" />
-        <img src="../images/Screen-3.jpg" alt="Grammar topic: explanation and examples" loading="lazy" />
-        <img src="../images/Screen-4.jpg" alt="Practice: trainers and quizzes" loading="lazy" />
-        <img src="../images/Screen-5.jpg" alt="Dictionary and personal list" loading="lazy" />
-        <img src="../images/Screen-6.jpg" alt="Kanji catalog with readings" loading="lazy" />
-        <img src="../images/Screen-7.jpg" alt="Hiragana and katakana" loading="lazy" />
-        <img src="../images/Screen-8.jpg" alt="Multiple-choice quiz" loading="lazy" />
+      <div data-gallery>
+        <div class="gallery-tabs" role="tablist" aria-label="Screenshot theme">
+          <button class="gallery-tab" type="button" role="tab" aria-selected="true" data-gallery-tab="light">Light theme</button>
+          <button class="gallery-tab" type="button" role="tab" aria-selected="false" data-gallery-tab="dark">Dark theme</button>
+        </div>
+        <div class="gallery-panel" data-gallery-panel="light" role="tabpanel">
+          <div class="screen-row">
+        <figure>
+          <picture>
+            <source srcset="../images/Screen-1.webp" type="image/webp" />
+            <img src="../images/Screen-1.jpg" alt="Home: daily goal and quick access" width="720" height="1616" loading="lazy" />
+          </picture>
+          <figcaption>Home: daily goal and quick access</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../images/Screen-2.webp" type="image/webp" />
+            <img src="../images/Screen-2.jpg" alt="Grammar: 231 topics by lesson" width="720" height="1616" loading="lazy" />
+          </picture>
+          <figcaption>Grammar: 231 topics by lesson</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../images/Screen-3.webp" type="image/webp" />
+            <img src="../images/Screen-3.jpg" alt="Grammar topic: explanation and examples" width="720" height="1616" loading="lazy" />
+          </picture>
+          <figcaption>Grammar topic: explanation and examples</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../images/Screen-4.webp" type="image/webp" />
+            <img src="../images/Screen-4.jpg" alt="Practice: trainers and quizzes" width="720" height="1616" loading="lazy" />
+          </picture>
+          <figcaption>Practice: trainers and quizzes</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../images/Screen-5.webp" type="image/webp" />
+            <img src="../images/Screen-5.jpg" alt="Dictionary and personal list" width="720" height="1616" loading="lazy" />
+          </picture>
+          <figcaption>Dictionary and personal list</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../images/Screen-6.webp" type="image/webp" />
+            <img src="../images/Screen-6.jpg" alt="Kanji catalog with readings" width="720" height="1616" loading="lazy" />
+          </picture>
+          <figcaption>Kanji catalog with readings</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../images/Screen-7.webp" type="image/webp" />
+            <img src="../images/Screen-7.jpg" alt="Hiragana and katakana" width="720" height="1616" loading="lazy" />
+          </picture>
+          <figcaption>Hiragana and katakana</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../images/Screen-8.webp" type="image/webp" />
+            <img src="../images/Screen-8.jpg" alt="Multiple-choice quiz" width="720" height="1616" loading="lazy" />
+          </picture>
+          <figcaption>Multiple-choice quiz</figcaption>
+        </figure>
+          </div>
+        </div>
+        <div class="gallery-panel" data-gallery-panel="dark" role="tabpanel" hidden>
+          <div class="screen-row">
+        <figure>
+          <picture>
+            <source srcset="../images/dark/Screen-dark-1.webp" type="image/webp" />
+            <img src="../images/dark/Screen-dark-1.jpg" alt="Home in dark theme" width="720" height="1616" loading="lazy" />
+          </picture>
+          <figcaption>Home in dark theme</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../images/dark/Screen-dark-2.webp" type="image/webp" />
+            <img src="../images/dark/Screen-dark-2.jpg" alt="Grammar in dark theme" width="720" height="1616" loading="lazy" />
+          </picture>
+          <figcaption>Grammar in dark theme</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../images/dark/Screen-dark-3.webp" type="image/webp" />
+            <img src="../images/dark/Screen-dark-3.jpg" alt="Quiz in dark theme" width="720" height="1616" loading="lazy" />
+          </picture>
+          <figcaption>Quiz in dark theme</figcaption>
+        </figure>
+        <figure>
+          <picture>
+            <source srcset="../images/dark/Screen-dark-4.webp" type="image/webp" />
+            <img src="../images/dark/Screen-dark-4.jpg" alt="Theme selection" width="720" height="1616" loading="lazy" />
+          </picture>
+          <figcaption>Theme selection</figcaption>
+        </figure>
+          </div>
+        </div>
       </div>
-      <p class="note" style="margin-top:1rem">
-        Interface shown in English; Russian and dark themes are also available in the app.
-      </p>
+      <p class="note" style="margin-top:0.4rem">Interface shown in Russian; English and dark theme are also available in the app.</p>
     </section>
 
+    <section class="section" id="honest">
+      <div class="callout">
+        <h2>Briefly about the app</h2>
+        <ul>
+          <li><strong>No account.</strong> No sign-up and no email required.</li>
+          <li><strong>No ads or subscriptions.</strong> No banners, paid features or hidden charges.</li>
+          <li><strong>No AI or chatbots.</strong> Just material, explanations and practice.</li>
+          <li><strong>No tracking.</strong> No built-in analytics or advertising SDKs.</li>
+          <li><strong>Data on your device.</strong> You can export progress to a file or delete it with the app.</li>
+          <li><strong>Audio is system TTS.</strong> It works if a Japanese voice is installed in Android.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <h2>FAQ</h2>
+      <div class="faq">
+        <details><summary>Is the app free?</summary><p>Yes. Mobile Sensei is free to download on Google Play and RuStore. There are no ads, subscriptions or in-app purchases.</p></details>
+        <details><summary>Does it need the internet?</summary><p>No. Grammar, kana, kanji, the dictionary and trainers work offline. The internet may only be needed by the app store for installation and updates.</p></details>
+        <details><summary>Where is my progress stored?</summary><p>Only on your device, in a local database and Android settings. No account is required, and data is not sent to the developer.</p></details>
+        <details><summary>Can I move my data to another phone?</summary><p>Yes. Settings include a file backup with progress, grammar, dictionaries, personal words and kanji. You can save the file and restore it on another device.</p></details>
+        <details><summary>Is Japanese audio available?</summary><p>Yes, it uses Android’s system text-to-speech engine (TTS). If a Japanese voice is not installed, you can add one in system settings.</p></details>
+        <details><summary>Is it suitable for beginners?</summary><p>Yes. Start with the first grammar topics, kana charts and short sessions. The material covers N5 and N4, but regularity matters most.</p></details>
+        <details><summary>Can I study words from my own list?</summary><p>Yes. The dictionary has a personal list, groups, tags and import from JSON, XLSX and CSV. Your words take part in practice alongside the general list.</p></details>
+      </div>
+    </section>
+
+    <section class="section" id="download">
+      <div class="cta-band">
+        <div>
+          <h2>Try it today</h2>
+          <p>Free on Android. No ads, subscriptions or account.</p>
+        </div>
+        <div class="cta-row" style="margin-top:0">
+          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.skull.nihongosensei&utm_source=mobilesensei.ru&utm_medium=website&utm_campaign=home_footer_en" data-track="google_play_footer">Google Play</a>
+          <a class="btn btn-primary" href="https://www.rustore.ru/catalog/app/com.skull.nihongosensei?utm_source=mobilesensei.ru&utm_medium=website&utm_campaign=home_footer_en" data-track="rustore_footer">RuStore</a>
+        </div>
+      </div>
+    </section>
+    </main>
     <footer class="site-footer">
-      <span>© Mobile Sensei</span>
-      <span>
+      <span>© Mobile Sensei · 3.0</span>
+      <nav aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="guides.html">Guides</a>
+        <a href="press.html">Press kit</a>
         <a href="privacy.html">Privacy</a>
-        ·
-        <a href="../index.html">Русский</a>
-        ·
         <a href="mailto:developdd85@gmail.com">developdd85@gmail.com</a>
-      </span>
+      </nav>
     </footer>
   </div>
 </body>
