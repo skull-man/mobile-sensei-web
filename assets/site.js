@@ -47,6 +47,44 @@
     else if (mq.addListener) mq.addListener(onChange);
   }
 
+  // Floating back-to-top button
+  function setupScrollTop() {
+    if (document.querySelector(".scroll-top")) return;
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "scroll-top";
+    var label = lang === "en" ? "Back to top" : "Наверх";
+    btn.setAttribute("aria-label", label);
+    btn.title = label;
+    btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"></path><path d="M5 12l7-7 7 7"></path></svg>';
+    document.body.appendChild(btn);
+    btn.addEventListener("click", function () {
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+    });
+    var ticking = false;
+    function update() {
+      btn.classList.toggle("is-visible", (window.scrollY || window.pageYOffset || 0) > 480);
+      ticking = false;
+    }
+    window.addEventListener("scroll", function () {
+      if (ticking) return;
+      ticking = true;
+      if (window.requestAnimationFrame) window.requestAnimationFrame(update);
+      else setTimeout(update, 100);
+    }, { passive: true });
+    update();
+    window.addEventListener("load", function () {
+      update();
+      setTimeout(update, 350);
+    });
+    window.addEventListener("hashchange", function () { setTimeout(update, 100); });
+    window.addEventListener("pageshow", update);
+    window.addEventListener("resize", update);
+    setInterval(update, 400);
+  }
+  setupScrollTop();
+
   document.querySelectorAll("[data-gallery-tab]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       var group = btn.closest("[data-gallery]");
